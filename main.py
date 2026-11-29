@@ -260,7 +260,7 @@ class ND_EdzesnaploApp:
         tengely_suly.set_xticklabels(cimkek, rotation=35, ha="right")
         tengely_suly.grid(True, alpha=0.3)
         tengely_suly.legend([suly_vonal, ismetles_vonal], ["Súly (kg)", "Ismétlés / sorozat"], loc="upper left")
-        abra.tight_layout()
+        plt.tight_layout()
         plt.show()
 
 
